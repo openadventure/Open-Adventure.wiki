@@ -9,6 +9,7 @@ The following is an alphabetical list of all the wiki articles related to **Open
 * [Contact Information](https://github.com/openadventure/Open-Adventure/wiki/Contact-Information) - Information about how to get in touch with the developers of the **Open Adventure** project. Includes community pages, forums, e-mail and chat.
 
 ## D
+* [Developing, Open Adventure](https://github.com/openadventure/Open-Adventure/wiki/Game-Development) - A technical how-to on installing the necessary software to make changes to the OA master files.
 
 ## E
 
