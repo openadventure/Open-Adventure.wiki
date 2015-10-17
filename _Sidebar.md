@@ -19,6 +19,7 @@
 * Adventure Rules
 * Spells & Psionics
 * Combat
+* Creatures & NPCS
 * RPGs & Adventure Games
 
 # Development
