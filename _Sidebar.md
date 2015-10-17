@@ -1,7 +1,7 @@
 ![Open Adventure Logo](http://www.geekguild.com/openadventure/images/mobileicon.png)
 
 # Navigation
-* Home
+* [Home](https://github.com/openadventure/Open-Adventure/wiki)
 * Search / Index
 * Special Message from Author
 * Contact / Help
