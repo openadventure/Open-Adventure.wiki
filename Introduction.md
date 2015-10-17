@@ -17,3 +17,6 @@ That's when Open Adventure was born. Conceived from the idea of maintaining the 
 **Open Adventure** is an adventure game that employs puzzles, story-driven exploration and action-packed quests all in one interactive game. To start playing **Open Adventure**, download the free *[Basic Rulebook](https://github.com/openadventure/Open-Adventure/blob/master/rulebook/biem/openadventure_basic.pdf)*. When you click on the link, click on the 'raw' button in the upper left corner of the document. This will prompt for you to download a [PDF](https://en.wikipedia.org/wiki/PDF) version of the rulebook.
 
 Because OA is open source, you are free to print this book for your own personal enjoyment! If you'd like to purchase a professional-made hardcopy of the *Basic Rulebook*, check out our [Lulu print page](http://www.lulu.com/shop/http://www.lulu.com/shop/kyle-mecklem/open-adventure-basic-rulebook-paperback/paperback/product-22354059.html).
+
+# Development & Contributions
+See the full [game development page](https://github.com/openadventure/Open-Adventure/wiki/Game-Development) for a detailed how-to get involved with the OA project.
