@@ -4,11 +4,11 @@ Anyone can contribute their own ideas, house rules, story ideas, creative skill-
 To get started, you'll need a few things first:
 
 1. **Download the Basic Rulebook** - Navigate to the following address:
-    `[https://github.com/openadventure/Open-Adventure/blob/master/rulebook/biem/openadventure_basic.pdf](https://github.com/openadventure/Open-Adventure/blob/master/rulebook/biem/openadventure_basic.pdf)`
+    `https://github.com/openadventure/Open-Adventure/blob/master/rulebook/biem/openadventure_basic.pdf`
 
 2. **Read the entire Basic Rulebook** - Familiarize yourself with the base game mechanics. If you have any questions or need help, see our [contact page](https://github.com/openadventure/Open-Adventure/wiki/Contact-Information).
 3. **Download LibreOffice or Open Office** - The master document for OA is written using an open source office suit known as LibeOffice. An alternative office suit, which was developed with the same code base as LO, known as Open Office, can be used instead. To download either office suits see below:
-    *LibreOffice* 5+: [https://www.libreoffice.org/](https://www.libreoffice.org/)
+    `*LibreOffice* 5+: https://www.libreoffice.org/`
     *Open Office* 4.1.1+: [http://www.openoffice.org/](http://www.openoffice.org/)
 4. **Install the downloaded office suit** - If you need help, follow the installation instructions below:
     *LibreOffice*: [https://www.libreoffice.org/get-help/install-howto/](https://www.libreoffice.org/get-help/install-howto/)
