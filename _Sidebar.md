@@ -2,7 +2,7 @@
 
 # Navigation
 * [Home](https://github.com/openadventure/Open-Adventure/wiki)
-* Search / Index
+* Search / [Index](https://github.com/openadventure/Open-Adventure/wiki/Wiki-Index)
 * Special Message from Author
 * Contact / Help
 
