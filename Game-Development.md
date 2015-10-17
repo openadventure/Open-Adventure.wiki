@@ -7,15 +7,26 @@ To get started, you'll need a few things first:
     `https://github.com/openadventure/Open-Adventure/blob/master/rulebook/biem/openadventure_basic.pdf` and click the button labeled `raw` in the upper-right corner of the document. This will invoke a download prompt. Choose a location to download the [PDF](https://en.wikipedia.org/wiki/Portable_Document_Format) rulebook.
 
 2. **Open & Read the Basic Rulebook** - Familiarize yourself with the base game mechanics. If you have any questions or need help, see our [contact page](https://github.com/openadventure/Open-Adventure/wiki/Contact-Information).
-3. **Download LibreOffice or Open Office** - The master document for OA is written using an open source office suit known as LibeOffice. An alternative office suit, which was developed with the same code base as LO, known as Open Office, can be used instead. To download either office suits see below:
+3. **Download LibreOffice or Open Office** - The master document for OA is written using an open source office suit known as LibeOffice. An alternative office suit, which was developed with the same code base as LO, known as Open Office, can be used instead. To download either office suite, navigate to the following address:
 
-`LibreOffice 5+: https://www.libreoffice.org/`
-``
-`Open Office 4.1.1+: http://www.openoffice.org/`
+LibreOffice 5+
+
+`https://www.libreoffice.org/`
+
+Open Office 4.1.1+
+
+`http://www.openoffice.org/`
 
 4. **Install the downloaded office suit** - If you need help, follow the installation instructions below:
-    *LibreOffice*: [https://www.libreoffice.org/get-help/install-howto/](https://www.libreoffice.org/get-help/install-howto/)
-    *Open Office*: [https://wiki.openoffice.org/w/images/7/7e/Installation_Guide_OOo3.pdf](https://wiki.openoffice.org/w/images/7/7e/Installation_Guide_OOo3.pdf)
+
+LibreOffice
+
+`https://www.libreoffice.org/get-help/install-howto/
+
+Open Office
+
+`https://wiki.openoffice.org/w/images/7/7e/Installation_Guide_OOo3.pdf
+
 5. **Download ODT Files** - ODT files are open document files that house the entire contents of a rulebook. Similair to Microsoft word files, the files contain all the text, tables, images and formatting data needed to open and edit the rulebooks. There are a number of ODT files (one for each rulebook). Decide which rulebook you wish to contribute to, then download its corresponding ODT file.
     Basic Rulebook, Intermediate Rulebook, Expert Rulebook, Master Rulebook or Game Master's Rulebook: [https://github.com/openadventure/Open-Adventure/tree/master/rulebook/biem](https://github.com/openadventure/Open-Adventure/tree/master/rulebook/biem)
     Complete Rulebook: [https://github.com/openadventure/Open-Adventure/tree/master/rulebook/v2](https://github.com/openadventure/Open-Adventure/tree/master/rulebook/v2)
