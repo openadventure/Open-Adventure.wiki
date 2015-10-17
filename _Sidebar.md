@@ -7,7 +7,7 @@
 * [Contact](https://github.com/openadventure/Open-Adventure/wiki/Contact-Information) / Help
 
 # Game Features
-* Introduction / Overview
+* [Introduction](https://github.com/openadventure/Open-Adventure/wiki/Introduction) / Overview
 * D6-D6 Mechanic
 * BIEM Series
 
