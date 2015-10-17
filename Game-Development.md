@@ -20,6 +20,7 @@ To get started, you'll need a few things first:
     Open Office: `https://wiki.openoffice.org/w/images/7/7e/Installation_Guide_OOo3.pdf`
 
 5. **Download ODT Files** - ODT files are open document files that house the entire contents of a rulebook. Similar to Microsoft word files, the files contain all the text, tables, images and formatting data needed to open and edit the rulebooks. There are a number of ODT files (one for each rulebook). Decide which rulebook you wish to contribute to, then download its corresponding ODT file.
+    
     Basic Rulebook, Intermediate Rulebook, Expert Rulebook, Master Rulebook or Game Master's Rulebook: `https://github.com/openadventure/Open-Adventure/tree/master/rulebook/biem`
 
     Complete Rulebook: `https://github.com/openadventure/Open-Adventure/tree/master/rulebook/v2`
