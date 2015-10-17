@@ -8,21 +8,19 @@
 
 # Game Features
 * Introduction / Overview
-* Game Mechanics
+* D6-D6 Mechanic
+* BIEM Series
+
+# Game Rules & Mechanics
 * Character Creation
+* Primary Traits
+* Secondary Traits
 * Equipment & Services
 * Adventure Rules
 * Spells & Psionics
 * Combat
-
-# Game Rules & Mechanics
-* Role-playing & Adventure Games
-* Primary Traits
-* Secondary Traits
-* BIEM Series
+* RPGs & Adventure Games
 
 # Development
-* Understanding the D6-D6 System
+* Contributing to OA
 * Making your own adventure
-* Custom Non-player Characters
-* Submitting new rules, ideas, artwork, etc.
