@@ -10,8 +10,11 @@ To get started, you'll need a few things first:
 3. **Download LibreOffice or Open Office** - The master document for OA is written using an open source office suit known as LibeOffice. An alternative office suit, which was developed with the same code base as LO, known as Open Office, can be used instead. To download either office suits see below:
 
 LibreOffice 5+:
+
 `https://www.libreoffice.org/`
+
 Open Office 4.1.1+:
+
 `http://www.openoffice.org/`
 
 4. **Install the downloaded office suit** - If you need help, follow the installation instructions below:
