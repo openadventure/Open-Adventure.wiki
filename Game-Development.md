@@ -21,7 +21,7 @@ To get started, you'll need a few things first:
 
 5. **Download ODT Files** - ODT files are open document files that house the entire contents of a rulebook. Similar to Microsoft word files, the files contain all the text, tables, images and formatting data needed to open and edit the rulebooks. There are a number of ODT files (one for each rulebook). Decide which rulebook you wish to contribute to, then download its corresponding ODT file.
     
-    Basic Rulebook, Intermediate Rulebook, Expert Rulebook, Master Rulebook or Game Master's Rulebook: `https://github.com/openadventure/Open-Adventure/tree/master/rulebook/biem`
+    Basic, Intermediate, Expert, Master or Game Master's Rulebook: `https://github.com/openadventure/Open-Adventure/tree/master/rulebook/biem`
 
     Complete Rulebook: `https://github.com/openadventure/Open-Adventure/tree/master/rulebook/v2`
 
@@ -33,4 +33,4 @@ To get started, you'll need a few things first:
 
     Download Fonts: `https://github.com/openadventure/Open-Adventure/tree/master/fonts`
 
-7. **Open the ODT File** - Your system is now setup and ready to begin editing the *Open Adventure** ODT files. Start by creating an instance of the LibreOffice or Open Office application, then click 'File > Open'. A file explorer prompt will appear asking you which file you would like to open in the application. Navigate your file system until you've located and selected the desired ODT file. Click 'open'.
+7. **Open the ODT File** - Your system is now setup and ready to begin editing the **Open Adventure** ODT files. Start by invoking an instance of the LibreOffice or Open Office application, then click `File > Open`. A file explorer prompt will appear asking you which file you would like to open in the application. Navigate your file system until you've located and selected the desired ODT file. Click `open`.
