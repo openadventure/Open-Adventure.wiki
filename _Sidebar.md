@@ -4,7 +4,7 @@
 * [Home](https://github.com/openadventure/Open-Adventure/wiki)
 * Search / [Index](https://github.com/openadventure/Open-Adventure/wiki/Wiki-Index)
 * Special Message from Author
-* Contact / Help
+* [Contact](https://github.com/openadventure/Open-Adventure/wiki/Contact-Information) / Help
 
 # Game Features
 * Introduction / Overview
