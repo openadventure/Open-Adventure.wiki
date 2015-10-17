@@ -3,7 +3,7 @@
 # Navigation
 * [Home](https://github.com/openadventure/Open-Adventure/wiki)
 * [Search](https://cse.google.com/cse/publicurl?cx=004368416696271431777:onhyyr4fbl0) / [Index](https://github.com/openadventure/Open-Adventure/wiki/Wiki-Index)
-* Special Message from Author
+* [Special Message from Author](https://github.com/openadventure/Open-Adventure/wiki/Introduction#special-message-from-the-author)
 * [Contact](https://github.com/openadventure/Open-Adventure/wiki/Contact-Information) / Help
 
 # Game Features
