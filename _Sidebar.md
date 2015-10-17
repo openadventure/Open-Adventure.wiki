@@ -23,5 +23,5 @@
 * RPGs & Adventure Games
 
 # Development
-* Contributing to OA
+* [Contributing to OA](https://github.com/openadventure/Open-Adventure/wiki/Game-Development)
 * Making your own adventure
