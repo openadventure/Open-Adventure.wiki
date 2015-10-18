@@ -24,5 +24,5 @@
 
 # Development
 * [Developing for OA](https://github.com/openadventure/Open-Adventure/wiki/Game-Development)
-* [Third-Party Developers](https://github.com/openadventure/Open-Adventure/wiki/Game-Development)
+* [Third-Party Developers](https://github.com/openadventure/Open-Adventure/wiki/Third-Party-Developers)
 * Making your own adventure
