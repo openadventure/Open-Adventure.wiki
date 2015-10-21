@@ -44,6 +44,7 @@ The following is an alphabetical list of all the wiki articles related to **Open
 ## S
 
 ## T
+* [Third Party Developers](https://github.com/openadventure/Open-Adventure/wiki/Third-Party-Developers) - A central resource for third party developers who wish to integrate with or develop for the **Open Adventure** ruleset.
 
 ## U
 
