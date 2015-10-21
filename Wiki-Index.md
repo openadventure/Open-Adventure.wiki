@@ -20,7 +20,7 @@ The following is an alphabetical list of all the wiki articles related to **Open
 ## H
 
 ## I
-* [Index, Wiki](https://github.com/openadventure/Open-Adventure/wiki/Wiki-Index) - Lists all the articles and wiki pages for the *Open Adventure* game.
+* [Index, Wiki](https://github.com/openadventure/Open-Adventure/wiki/Wiki-Index) - Lists all the articles and wiki pages for the **Open Adventure** game.
 * [Introduction](https://github.com/openadventure/Open-Adventure/wiki/Introduction) - An introduction to **Open Adventure** and what the project goals are. Also covers details on how to begin contributing to the project.
 
 ## J
