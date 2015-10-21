@@ -1,1 +1,3 @@
-This section is coming soon...stay tuned!
+Game designers, developers and content writers who wish to use **Open Adventure** as a base ruleset should use the [Open Adventure Media](https://github.com/openadventure/Open-Adventure/tree/master/open_adventure_media) files in their products. The **Open Adventure** Media contains a "Compatible with Open Adventure" logo that can be used as a cover badge for rules, adventure and supplement books.
+
+All media logos are .XCF files which can be opened, edited and manipulated with the open source [GIMP](http://www.gimp.org/) image manipulation application. For details with working on XCF files, see the [How-To Documentation](http://www.gimp.org/docs/).
