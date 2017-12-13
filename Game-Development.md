@@ -15,7 +15,7 @@ For help installing Git, [click here](http://git-scm.com/downloads).
 You'll need to download and read the **Open Adventure** rulebooks, as to familiarize yourself with the core mechanics of the game.
 
 1. **Download the Basic Rulebook** - Navigate to the following address:
-    `https://github.com/openadventure/Open-Adventure/blob/master/rulebook/biem/openadventure_basic.pdf` and click the button labeled `raw` in the upper-right corner of the document. This will invoke a download prompt. Choose a location to download the [PDF](https://en.wikipedia.org/wiki/Portable_Document_Format) rulebook.
+    `https://github.com/openadventure/Open-Adventure/blob/master/rulebook/basic_1.0.pdf` and click the button labeled `raw` in the upper-right corner of the document. This will invoke a download prompt. Choose a location to download the [PDF](https://en.wikipedia.org/wiki/Portable_Document_Format) rulebook.
 
 2. **Open & Read the Basic Rulebook** - Familiarize yourself with the base game mechanics. If you have any questions or need help, see our [contact page](https://github.com/openadventure/Open-Adventure/wiki/Contact-Information).
 
