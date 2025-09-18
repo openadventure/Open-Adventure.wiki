@@ -1,1 +1,1 @@
-[Open Adventure Website](http://geekguild.com/openadventure/)
+[Open Adventure Website](http://aelira.com/openadventure/)
